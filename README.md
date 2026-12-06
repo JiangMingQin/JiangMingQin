@@ -56,7 +56,7 @@ Python · Unity · Blender — do what I want
 
 <div align="center">
 
-<a href="mailto:3315536229@qq.com"><img src="https://img.shields.io/badge/3315536229%40qq.com-cba6f7?style=flat-square&labelColor=1e1e2e&logo=maildotru&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/3315536229%40qq.com-cba6f7?style=flat-square&labelColor=1e1e2e&logo=maildotru&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/JiangMingQin"><img src="https://img.shields.io/badge/GitHub-JiangMingQin-cdd6f4?style=flat-square&labelColor=1e1e2e&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <sub>欢迎聊技术美术、工具开发、智能算法，或者独立游戏。</sub>
