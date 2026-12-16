@@ -22,12 +22,14 @@ Python · Unity · Blender — do what I want
 |:---|:---|:---|
 | **[LazyTkinter](https://github.com/JiangMingQin/LazyTkinter)** <sub>v0.13.0 · MIT</sub> | 基于 CustomTkinter 的声明式 GUI 库。链式语法让控件属性直接出现在代码补全里，以减少反复查阅文档 | Python · CustomTkinter · Declarative UI |
 | **[CH3-Orange-Tab](https://github.com/JiangMingQin/CH3-Orange-Tab)** <sub>v1.2.0 · MIT</sub> | 科幻终端风格的浏览器新标签页。原生 ES Modules，Manifest V3，无构建、无第三方运行时依赖 | JavaScript · Chrome Extension · UI/UX |
-| **Workflow Engine** <sub>In progress</sub> | 节点式工作流界面。设计上参考 Rust 的强约束与 Go 的简约核心，能力交给外部自定义节点，交互灵感源自 ComfyUI 与 Blender | Python · VueFlow · FastAPI · NaiveUI |
+| **Workflow Engine** <sub>In progress</sub> | 节点式工作流界面。设计上参考 Rust 的强约束与 Go 的简约核心理念，能力交给外部自定义节点，交互灵感源自 ComfyUI 与 Blender | Python · Pyside6 |
 
 
 ## 🧠 Algorithms
 
-敬请期待
+| 项目 | 说明 | 技术 |
+|:---|:---|:---|
+| **Moxing** <sub>In progress</sub> | 基于改进差分进化/遗传算法的可编辑矢量图元绘画工作台，支持算法拟合/人工编辑/笔刷（图元）自定义 | Python · Pyside6 · CuteCanvas |
 
 ## 🛠 Tech Stack
 
@@ -46,7 +48,7 @@ Python · Unity · Blender — do what I want
 
 - **Unity** — 动画状态机、资产导入、Terrain 地编
 - **Blender** — 材质与贴图流程、人物与建筑建模；使用 `bpy` 脚本做程序化生成和插件
-- **C4D** — 材质、简单动画与渲染
+- **C4D** — 材质、简单动画与产品图渲染
 
 ### 📊 Numbers
 
