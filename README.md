@@ -29,7 +29,7 @@ Python · Unity · Blender — do what I want
 
 | 项目 | 说明 | 技术 |
 |:---|:---|:---|
-| **Moxing** <sub>In progress</sub> | 基于改进差分进化/遗传算法的可编辑矢量图元绘画工作台，支持算法拟合/人工编辑/笔刷（图元）自定义 | Python · Pyside6 · CuteCanvas |
+| **Moxing** <sub>In progress</sub> | 基于智能算法的可编辑矢量图元绘画工作台，支持算法拟合/人工编辑/笔刷（图元）自定义 | Python · Pyside6 · CuteCanvas |
 
 ## 🛠 Tech Stack
 
